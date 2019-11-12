@@ -1,0 +1,30 @@
+# Operation Far Horizon
+
+**EYES ONLY**
+
+FROM: HQ
+
+TO: Operation Command
+
+Following authorisation from Parliament and confirmation in NATO briefings, you are requested and required to take command of the HMS Virtuous and carry out any and all necessary operations to relieve the inhabitants of the Northern Horizon Islands Division.
+
+## Geopolitical background: The Horizon Islands Federation
+
+![Horizon Islands Flag](https://vignette.wikia.nocookie.net/armedassault/images/2/2f/Arma3-flag-horizonislands.png/revision/latest?cb=20181210010936)
+
+The Horizon Islands Federation, situated in the south Pacific ocean, is a collection of volcanic islands. The islands declared independence from France in 1827, and established themselves as a loose republic. The following fifty years saw heavy investment from American companies, eager to exploit the natural resources of the islands. 
+
+Protests against working conditions in the 1960s were heavily suppressed by the government of the time, who then began heavily importing arms and armour from the United States. This has continued to this day, and many American soldiers have seen the idea of a tour of duty as an advisor or private security provider in the island chain as an excellent step after leaving the American army.
+
+The government is nominally a democracy, though opposition parties are frequently prevented from fielding candidates in any elections. Much of the political power resides with the Tanoan Sugar Company, a large agricultural and mining conglomerate owned by a series of American shell corporations.
+
+Recent economic conditions in the area have seen the Horizon Islands military forces stepping up operations in the South Pacific. It is believed that this has been instigated by the Tanoan Sugar Company as they seek to further their influence in Fiji and Tonga.
+
+## Area of Operations
+
+![Horizon Islands North Division](https://vignette.wikia.nocookie.net/armedassault/images/4/44/Arma3-country-horizonislands-topographicmap.png/revision/latest?cb=20181210011440)
+
+The first stage of **Operation Far Horizon** is to take and hold the Northern Division of the federation. This group of islands includes Tanoa, Moddergat, Balavu, Katkoula and Tuvanaka.
+
+Tanoa, the largest of these islands, is home to the region's capital, *Georgetown*, and much of the area's heavy industry and shipping activity, but is also anticipated to have the largest military resistance.
+
