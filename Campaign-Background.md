@@ -28,3 +28,9 @@ The first stage of **Operation Far Horizon** is to take and hold the Northern Di
 
 Tanoa, the largest of these islands, is home to the region's capital, *Georgetown*, and much of the area's heavy industry and shipping activity, but is also anticipated to have the largest military resistance.
 
+## Rules of engagement
+
+### History and Heritage
+
+As you are aware, one of the stipulations from NATO is our forces follow the rules of engagement set down in the 1954 Hague Convention for the Protection of Cultural Property in Armed Conflict when fighting around sites and areas that come under its protection. These will be marked with the Blue Shield symbol, and known sites of heritage are:
+- (fill these in later)
