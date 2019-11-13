@@ -30,6 +30,8 @@ Tanoa, the largest of these islands, is home to the region's capital, *Georgetow
 
 ## Rules of engagement
 
+The forces deployed are authorised to commence and commit an attack on the geographical area defined above as Northern Division of the Horizon Island Federation. When planning operations and carrying out defenses, the Rules of Engagement (ROE) are to be guided in principle by the San Remo Handbook ([http://www.iihl.org/wp-content/uploads/2017/11/ROE-HANDBOOK-ENGLISH.pdf](San Remo Rules Of Engagement) with further additions and refinements to be at the Operational Commander's discretion.
+
 ### History and Heritage
 ![Logo of the Blue Shield organisation](https://theblueshield.org/wp-content/uploads/2018/11/Logo-w-type-web_1080.png)
 As you are aware, one of the stipulations from NATO is our forces follow the rules of engagement set down in the 1954 Hague Convention for the Protection of Cultural Property in Armed Conflict when fighting around sites and areas that come under its protection. These will be marked with the Blue Shield symbol, and known sites of heritage are:
