@@ -1,6 +1,6 @@
 # Operation Far Horizon
 
-**EYES ONLY**
+**`EYES ONLY`**
 
 FROM: HQ
 
@@ -31,6 +31,6 @@ Tanoa, the largest of these islands, is home to the region's capital, *Georgetow
 ## Rules of engagement
 
 ### History and Heritage
-
+![Logo of the Blue Shield organisation](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Blue_Shield_logo.png/1920px-The_Blue_Shield_logo.png)
 As you are aware, one of the stipulations from NATO is our forces follow the rules of engagement set down in the 1954 Hague Convention for the Protection of Cultural Property in Armed Conflict when fighting around sites and areas that come under its protection. These will be marked with the Blue Shield symbol, and known sites of heritage are:
 - (fill these in later)
