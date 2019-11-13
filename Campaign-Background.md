@@ -1,10 +1,12 @@
 # Operation Far Horizon
 
-**`EYES ONLY`**
+### **`EYES ONLY`**
 
-FROM: HQ
+### **FROM**: HQ
 
-TO: Operation Command
+### **TO**: Operation Command
+
+### **RE**: Authorisation of Operation Far Horizon
 
 Following authorisation from Parliament and confirmation in NATO briefings, you are requested and required to take command of the HMS Virtuous and carry out any and all necessary operations to relieve the inhabitants of the Northern Horizon Islands Division.
 
