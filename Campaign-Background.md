@@ -20,7 +20,11 @@ Protests against working conditions in the 1960s were heavily suppressed by the 
 
 The government is nominally a democracy, though opposition parties are frequently prevented from fielding candidates in any elections. Much of the political power resides with the Tanoan Sugar Company, a large agricultural and mining conglomerate owned by a series of American shell corporations.
 
-Recent economic conditions in the area have seen the Horizon Islands military forces stepping up operations in the South Pacific. It is believed that this has been instigated by the Tanoan Sugar Company as they seek to further their influence in Fiji and Tonga.
+Recent economic conditions in the area have seen the Horizon Islands military forces stepping up operations in the South Pacific. It is believed that this has been instigated by the Tanoan Sugar Company as they seek to further their influence in Fiji and Tonga. In addition to this, strong evidence has been provided that the government of the islands is engaging in a widespread and systematic abuse of human rights, with the assistance of their military forces. Whilst the United States publicly denounces the actions of the islands' government, COMINT has provided proof that they are still actively supplying military aid.
+
+## Tasking
+
+The outline and aim of Operation Far Horizon is to remove the current government of the Horizon Island Federation from power. Situational analysis suggests that this will require both civilian and military targets to be occupied by our forces. 
 
 ## Area of Operations
 
