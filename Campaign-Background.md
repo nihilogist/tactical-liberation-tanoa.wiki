@@ -36,7 +36,7 @@ Tanoa, the largest of these islands, is home to the region's capital, *Georgetow
 
 ## Rules of engagement
 
-The forces deployed are authorised to commence and commit an attack on the geographical area defined above as Northern Division of the Horizon Island Federation. When planning operations and carrying out defenses, the Rules of Engagement (ROE) are to be guided in principle by the San Remo Handbook ([http://www.iihl.org/wp-content/uploads/2017/11/ROE-HANDBOOK-ENGLISH.pdf](San Remo Rules Of Engagement) with further additions and refinements to be at the Operational Commander's discretion.
+The forces deployed are authorised to commence and commit an attack on the geographical area defined above as Northern Division of the Horizon Island Federation. When planning operations and carrying out defenses, the Rules of Engagement (ROE) are to be guided in principle by the San Remo Handbook ([http://www.iihl.org/wp-content/uploads/2017/11/ROE-HANDBOOK-ENGLISH.pdf](San Remo Rules Of Engagement) with further additions and refinements to be at the Operational Commander's discretion. In *all cases* British troops must follow the laws of armed conflict as summarised in [https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/619906/2017-04714.pdf](Laws Of Armed Conflict)
 
 ### History and Heritage
 ![Logo of the Blue Shield organisation](https://theblueshield.org/wp-content/uploads/2018/11/Logo-w-type-web_1080.png)
