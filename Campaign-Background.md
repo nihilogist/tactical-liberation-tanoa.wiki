@@ -16,11 +16,27 @@ Following authorisation from Parliament and confirmation in NATO briefings, you 
 
 The Horizon Islands Federation, situated in the south Pacific ocean, is a collection of volcanic islands. The islands declared independence from France in 1827, and established themselves as a loose republic. The following fifty years saw heavy investment from American companies, eager to exploit the natural resources of the islands. 
 
-Protests against working conditions in the 1960s were heavily suppressed by the government of the time, who then began heavily importing arms and armour from the United States. This has continued to this day, and many American soldiers have seen the idea of a tour of duty as an advisor or private security provider in the island chain as an excellent step after leaving the American army.
+Protests against working conditions in the 1960s were heavily suppressed by the government of the time, who then began heavily importing arms and armour from the United States. This has continued until very recently, and many American soldiers have seen the idea of a tour of duty as an advisor or private security provider in the island chain as an excellent step after leaving the American army.
 
 The government is nominally a democracy, though opposition parties are frequently prevented from fielding candidates in any elections. Much of the political power resides with the Tanoan Sugar Company, a large agricultural and mining conglomerate owned by a series of American shell corporations.
 
-Recent economic conditions in the area have seen the Horizon Islands military forces stepping up operations in the South Pacific. It is believed that this has been instigated by the Tanoan Sugar Company as they seek to further their influence in Fiji and Tonga. In addition to this, strong evidence has been provided that the government of the islands is engaging in a widespread and systematic abuse of human rights, with the assistance of their military forces. Whilst the United States publicly denounces the actions of the islands' government, COMINT has provided proof that they are still actively supplying military aid.
+Recent economic conditions in the area have seen the Horizon Islands military forces stepping up operations in the South Pacific. It is believed that this has been instigated by the Tanoan Sugar Company as they seek to further their influence in Fiji and Tonga. In addition to this, strong evidence has been provided that the government of the islands is engaging in a widespread and systematic abuse of human rights, with the assistance of their military forces. 
+
+## OPFOR Military Capabilities
+
+The Horizon Islands military is relatively well-equipped for the region due to the heavy import of US military hardware. Furthermore, they currently employ large numbers of ex-army personnel from America to advise and train their troops, as well as serving alongside the Horizon Islanders themselves.
+
+### Infantry
+
+The Horizon Islands infantry is well-equipped and quite well-trained. Much of their equipment is last-generation or current generation armour and arms from the American armed forces.
+
+### Armour
+
+Given the terrain, most of the vehicles imported to the Horizon Islands are of the MRAP and APC types.
+
+### Aircraft
+
+It is known that the Horizon Islands have recently stepped up their acquisition of air assets. They have a large reserve of helicopters, both transport and attack variants, and have purchased several F16 aircraft.
 
 ## Tasking
 
