@@ -40,5 +40,4 @@ The forces deployed are authorised to commence and commit an attack on the geogr
 
 ### History and Heritage
 ![Logo of the Blue Shield organisation](https://theblueshield.org/wp-content/uploads/2018/11/Logo-w-type-web_1080.png)
-As you are aware, one of the stipulations from NATO is our forces follow the rules of engagement set down in the 1954 Hague Convention for the Protection of Cultural Property in Armed Conflict when fighting around sites and areas that come under its protection. These will be marked with the Blue Shield symbol, and known sites of heritage are:
-- (fill these in later)
+As you are aware, one of the stipulations from NATO is our forces follow the rules of engagement set down in the 1954 Hague Convention for the Protection of Cultural Property in Armed Conflict when fighting around sites and areas that come under its protection. These will be marked with the Blue Shield symbol. Operational command is consulting with archaeological experts and will provide a list of known sites to the command team before the operation commences.
