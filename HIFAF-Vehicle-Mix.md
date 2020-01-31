@@ -12,3 +12,4 @@ Whenever a vehicle is selected, subject to modification by fnc_GetAdaptiveVehicl
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |8%|29%|29%|6%|29%|12%|3%|
 
+To see exactly what vehicles are in the mix, review [the complete preset file which includes the vehicle arrays.](https://github.com/nihilogist/tactical-liberation-tanoa/blob/master/presets/opfor/apex.sqf)
