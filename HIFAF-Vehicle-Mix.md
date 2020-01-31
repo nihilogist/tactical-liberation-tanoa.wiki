@@ -1,7 +1,7 @@
 Not counting the effects of fnc_GetAdaptiveVehicle, the vehicle matrix is as follows:
 
 Militia						
-HUMVEE	MRAP	APC	ARMCAR	IFV	MGS	Tank
+|HUMVEE|MRAP|APC|ARMCAR|IFV|MGS|Tank
 10	4	4	8	1	0	0
 37%	15%	15%	30%	4%	0%	0%
 						
